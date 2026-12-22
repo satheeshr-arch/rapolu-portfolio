@@ -36,7 +36,7 @@ function App() {
 
   return <div className="site-shell">
     <div className="ambient ambient-one"/><div className="ambient ambient-two"/><div className="grid-overlay"/>
-    <header className="topbar"><a className="brand" href="#home"><span className="brand-mark">RS<span>.</span></span><span className="brand-label">PORTFOLIO <i>& KNOWLEDGE HUB</i></span></a>
+    <header className="topbar"><a className="brand" href="#home"><span className="brand-mark">Rapolu Satheesh<span>.</span></span><span className="brand-label">PORTFOLIO <i>& KNOWLEDGE HUB</i></span></a>
       <nav className={menuOpen ? 'nav-links open' : 'nav-links'}>{nav.map(([label, href]) => <a key={label} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}<a href="#contact" className="nav-contact" onClick={() => setMenuOpen(false)}>Let's connect <ArrowUpRightIcon /></a></nav>
       <button className="mobile-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? <X/> : <Menu/>}</button>
     </header>
